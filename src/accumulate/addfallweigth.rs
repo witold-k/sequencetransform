@@ -3,7 +3,6 @@
 
 use num_traits::cast::FromPrimitive;
 
-use crate::*;
 use crate::accumulate::*;
 
 impl<ITEMOUT> Default for AddFallWeigth<ITEMOUT> {

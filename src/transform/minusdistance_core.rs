@@ -78,7 +78,7 @@ where
         let greater = values[j] < values[i];
         // The first different value at j was consumed by the old iterator.
         // A crossing at k consumes k too, leaving k elements.
-        let remaining = tree.rightmost(j, values[i], greater).map_or(0, |k| k);
+        let remaining = tree.rightmost(j, values[i], greater).unwrap_or(0);
         let distance = i - remaining;
         let signed = if greater { distance as isize } else { -(distance as isize) };
         out[i] = FromPrimitive::from_isize(signed).unwrap();

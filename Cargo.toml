@@ -13,13 +13,11 @@ edition = "2021"
 # using #[derive(Serialize, Deserialize)] to make Serde work with structs
 # and enums defined in your crate.
 serde = { version = "1.0", features = ["derive"] }
-rkyv = "0.8.14"
 
 # for number -> string -------------------------------------------------------
 itoa = "1.0.15"
 
 # stack allocated vector and itertools ---------------------------------------
-arrayvec = { version = "0.7.6", features = ["serde"] }
 num-traits = "0.2.19"
 
 # math -----------------------------------------------------------------------
